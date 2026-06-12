@@ -2,13 +2,13 @@
 
 After the Eclipse plugin is downloaded and authentication is complete, the plugin starts the workspace scan. You may notice a confirmation that a workspace scan is starting. Alternatively, you can trigger a workspace scan from the context menu of your Project, or from the Snyk View.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2022-10-19 at 09.02.25.png" alt=""><figcaption><p>Starting workspace scan</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/starting-workspace-scan.png" alt=""><figcaption><p>Starting workspace scan</p></figcaption></figure>
 
 ## Issues are displayed in the Eclipse plugin
 
 All of the issues found by Snyk are now integrated natively with Eclipse flows. Issues are shown in the **Problems** tab, as illustrated in the following screen image. There is a squiggly line indicating the issue while you code, along with gutter icons to indicate where the issue is.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2022-05-13 at 12.20.26.png" alt=""><figcaption><p>Eclipse Problems tab</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/eclipse-problems-tab.png" alt=""><figcaption><p>Eclipse Problems tab</p></figcaption></figure>
 
 In addition, starting with version 3+, Snyk provides a custom UI in the Snyk Tab, that displays issue details:
 
@@ -20,7 +20,7 @@ Filter issues by severity level to reduce noise and focus on high-severity issue
 
 To hide low-severity issues, navigate to **View > Severity** and clear **Low Severity**. Select **Show All Severities** to enable or disable all severity filters.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-12-22 at 15.55.35.png" alt=""><figcaption><p>Severity filters in the View menu</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/severity-filters-menu.png" alt=""><figcaption><p>Severity filters in the View menu</p></figcaption></figure>
 
 ## Issue View Options
 
@@ -30,7 +30,7 @@ To hide low-severity issues, navigate to **View > Severity** and clear **Low Sev
 These filters do not apply if you disable **Code Consistent Ignores** for the Organization.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-12-22 at 15.58.46.png" alt=""><figcaption><p>Issue View Options alongside the Net New filter in the View menu</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/issue-options-alongside-net-filter-menu.png" alt=""><figcaption><p>Issue View Options alongside the Net New filter in the View menu</p></figcaption></figure>
 
 ## Net new issues versus all issues
 

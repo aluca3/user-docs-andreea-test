@@ -32,19 +32,19 @@ This report shows the test usage in the IDE, CLI, and Snyk Studio by developers.
 
 * Total number of developers running scans and the number of scans in IDE, CLI, and Agentic integrations (Snyk Studio)
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-22 at 10.16.07.png" alt="Total number of developers running scans and the number of scans in IDE, CLI, and Agentic integrations (Snyk Studio)"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/total-number-developers-running-scans-number.png" alt="Total number of developers running scans and the number of scans in IDE, CLI, and Agentic integrations (Snyk Studio)"><figcaption></figcaption></figure>
 
 * Charts and summary tables breaking down this data by the environment of the scan
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-22 at 10.18.03.png" alt="Developers running scans by type of environment and Total number of scans by developer graphs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/developers-running-scans-type-environment-total.png" alt="Developers running scans by type of environment and Total number of scans by developer graphs"><figcaption></figcaption></figure>
 
 * Charts and summary tables breaking down this data by different dimensions, such as IDE plugins or Agentic integrations
 
-<div><figure><img src="../../../.gitbook/assets/Screenshot 2025-07-22 at 10.19.11.png" alt="Developers running scans by IDE and Total number of IDE scans graphs"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/Screenshot 2025-07-22 at 10.19.17.png" alt="Developers running scans by Agentic integrations and Total number of scans run by Agentic integrations graphs"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/developers-running-scans-ide-total-number.png" alt="Developers running scans by IDE and Total number of IDE scans graphs"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/developers-running-scans-agentic-integrations-total.png" alt="Developers running scans by Agentic integrations and Total number of scans run by Agentic integrations graphs"><figcaption></figcaption></figure></div>
 
 * Charts and summary tables breaking down this data by the Snyk scan type
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-07-22 at 10.20.04.png" alt="Charts and summary tables breaking down this data by the Snyk scan type"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/charts-summary-tables-breaking-down-data.png" alt="Charts and summary tables breaking down this data by the Snyk scan type"><figcaption></figcaption></figure>
 
 * List of organizations and developers adopting Snyk locally
 

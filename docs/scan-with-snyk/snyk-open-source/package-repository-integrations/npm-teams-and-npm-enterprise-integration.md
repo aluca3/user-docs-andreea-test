@@ -40,4 +40,4 @@ You can configure token-based authentication for npm Teams and npm Enterprise in
 2. Enter **Public URL** and **Token** values.
 3. Click **Save**.
 
-<figure><img src="../../../.gitbook/assets/image (35) (1).png" alt="npm credentials screen"><figcaption><p>npm credentials screen</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/npm-credentials.png" alt="npm credentials screen"><figcaption><p>npm credentials screen</p></figcaption></figure>

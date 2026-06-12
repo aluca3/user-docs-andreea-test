@@ -10,7 +10,7 @@ The **Snyk analysis panel** on the left shows the time the analysis took and a l
 
 Each issue contains a severity icon that has the following meaning:
 
-| ![](<../../../../.gitbook/assets/image (50) (1).png>) Critical severity | May allow attackers access to sensitive data and to run code on your application.                                                            |
+| ![](<../../../../.gitbook/assets/overview-results.png>) Critical severity | May allow attackers access to sensitive data and to run code on your application.                                                            |
 | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![](<../../../../.gitbook/assets/image (29).png>) High severity         | May allow attackers access to sensitive data on your application.                                                                            |
 | ![](<../../../../.gitbook/assets/image (62).png>) Medium severity       | May allow attackers under some conditions to have access to sensitive data on your application.                                              |

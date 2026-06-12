@@ -7,7 +7,7 @@ You can access Snyk Studio, including Snyk's MCP server, in VSCode to secure cod
 * Click [this link](cursor:extension/snyk-security.snyk-vulnerability-scanner) to open up the Snyk Security plugin directly
 * Click `Install`
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-10-13 at 2.19.30 PM.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/access-studio-using-security-extension.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Enable Secure At Inception
 

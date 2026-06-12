@@ -99,7 +99,7 @@ When the current role is deleted, all its existing members, including service ac
 
 Pre-defined roles cannot be deleted from your Group.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2022-05-17 at 09.59.27.png" alt=""><figcaption><p>Prompt to delete a role and reassign members</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/prompt-delete-role-reassign-members.png" alt=""><figcaption><p>Prompt to delete a role and reassign members</p></figcaption></figure>
 
 ## Assign roles
 
@@ -122,7 +122,7 @@ You can invite new members to the Organization with an assigned role.
 
 Click **Add members** > **Invite new members** and select the role to assign from the **New Members join as** dropdown.
 
-<div align="left"><figure><img src="../../.gitbook/assets/Screen Shot 2022-02-24 at 12.51.45 PM.png" alt=""><figcaption><p>Add members to your Organization</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/add-members-organization.png" alt=""><figcaption><p>Add members to your Organization</p></figcaption></figure></div>
 
 Click the **Add members** button > **Add existing members** to promote current Group Members to an Organization-specific role.
 

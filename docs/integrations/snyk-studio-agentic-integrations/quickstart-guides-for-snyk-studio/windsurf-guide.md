@@ -7,7 +7,7 @@ Access [Snyk Studio](../../../discover-snyk/getting-started/glossary.md#snyk-stu
 1. Open the Snyk Security plugin in Windsurf
 2. Click `Install`
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-10-13 at 2.19.30 PM.png" alt="Install the Snyk Security plugin in Visual Studio Code"><figcaption><p>Install the Snyk Security plugin in Visual Studio Code</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/access-studio-using-security-extension.png" alt="Install the Snyk Security plugin in Visual Studio Code"><figcaption><p>Install the Snyk Security plugin in Visual Studio Code</p></figcaption></figure>
 
 ### Enable "Secure At Inception"
 

@@ -38,7 +38,7 @@ By default, all levels are selected. You must select at least one.
 
 Snyk severity icons have the following meaning:
 
-| ![](<../../../.gitbook/assets/image (50) (1).png>) Critical severity | May allow attackers to access sensitive data and run code on your application.                                                               |
+| ![](<../../../.gitbook/assets/overview-results.png>) Critical severity | May allow attackers to access sensitive data and run code on your application.                                                               |
 | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![](<../../../.gitbook/assets/image (29).png>) High severity         | May allow attackers to access sensitive data on your application.                                                                            |
 | ![](<../../../.gitbook/assets/image (62).png>) Medium severity       | May allow attackers under some conditions to access sensitive data on your application.                                                      |

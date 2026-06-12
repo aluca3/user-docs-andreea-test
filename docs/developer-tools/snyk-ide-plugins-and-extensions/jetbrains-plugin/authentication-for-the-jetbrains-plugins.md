@@ -20,7 +20,7 @@ Follow the next steps to authenticate:
 
 1. After the extension is installed, click the Snyk icon in the navigation bar, then click **Trust project and scan**.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-06-03 at 11.17.13 AM.png" alt=""><figcaption><p>Snyk icon and connect and trust</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/icon-connect-trust.png" alt=""><figcaption><p>Snyk icon and connect and trust</p></figcaption></figure>
 
 2. A new browser window opens, requiring you to log in to your Snyk account.
 3. In the next prompt, the Snyk IDE plugin requests access to act on your behalf. Click **Grant app access**.

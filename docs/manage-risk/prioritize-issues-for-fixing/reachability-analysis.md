@@ -145,7 +145,7 @@ To enable or disable **Reachability in the Snyk CLI and CI/CD integrations** for
 2. Under **Reachability for Snyk CLI and CI/CD integrations**, toggle **Enable Reachability for Snyk CLI and CI/CD integrations** on or off.
 3. Confirm the selection to save changes.
 
-<figure><img src="../../.gitbook/assets/image (45) (1).png" alt="Enable Reachability for Snyk CLI and CI/CD integrations in Snyk Preview"><figcaption><p>Enable Reachability for Snyk CLI and CI/CD integrations in Snyk Preview</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/enable-reachability-cli-ci-cd-integrations.png" alt="Enable Reachability for Snyk CLI and CI/CD integrations in Snyk Preview"><figcaption><p>Enable Reachability for Snyk CLI and CI/CD integrations in Snyk Preview</p></figcaption></figure>
 
 ### **Enable reachability** analysis **for brokered connections**
 

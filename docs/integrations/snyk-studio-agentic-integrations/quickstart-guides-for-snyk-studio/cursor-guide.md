@@ -13,7 +13,7 @@ For installation instructions, visit [Getting started with Snyk Studio](../getti
 * Click [this link](cursor:extension/snyk-security.snyk-vulnerability-scanner) to open up the Snyk Security extension directly
 * Click `Install`
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2025-10-13 at 2.19.30 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/access-studio-using-security-extension.png" alt=""><figcaption></figcaption></figure>
 
 ### Enable Secure At Inception
 
@@ -27,7 +27,7 @@ Choosing **Yes** activates `Auto Configure Snyk Mcp Server` and sets the `Secure
 
 Users who previously installed the VS Code IDE extensions and did not enable Secure at Inception using the modal window can enable them after the fact through the IDE extension settings. Users can also update Secure at Inception settings or disable them by setting the `Execution Frequency` to "Manual."
 
-<figure><img src="../../../.gitbook/assets/image (1) (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/updating-secure-inception-setting.png" alt=""><figcaption></figcaption></figure>
 
 ### Authenticate
 

@@ -24,11 +24,11 @@ This command:
 * Sets up Snyk Studio in Claude Code.
 * Configures Snyk Studio's Secure at inception directives in Claude Code's global rules file.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2026-01-09 at 3.23.45 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/install-npx-2.png" alt=""><figcaption></figcaption></figure>
 
 To verify installation, use the `/mcp` command within Claude:
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2026-01-09 at 3.26.38 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/install-npx.png" alt=""><figcaption></figcaption></figure>
 
 Select **View Tools** to look at all of the commands and tooling Snyk uses as part of its execution. The descriptions also include instructions specific for the LLM. These are capitalized to help you differentiate. These tools include:
 

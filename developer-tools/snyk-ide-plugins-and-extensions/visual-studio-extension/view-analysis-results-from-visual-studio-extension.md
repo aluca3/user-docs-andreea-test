@@ -14,7 +14,7 @@ Filter by severity by selecting one or more of the severities when you open the 
 
 Users can configure the Snyk extension using the **Solution settings** in the **Options**.
 
-<figure><img src="../../.gitbook/assets/image (41) (1).png" alt=""><figcaption><p>Add the -d parameter in the Solution settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/add-d-parameter-solution-settings.png" alt=""><figcaption><p>Add the -d parameter in the Solution settings</p></figcaption></figure>
 
 ## Net new Issues versus all issues
 

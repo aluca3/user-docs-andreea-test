@@ -79,7 +79,7 @@ The analysis starts automatically.
 Alternatively, run the `Snyk: Set Token` command and paste the token in the text field.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (80) (1).png" alt=""><figcaption><p>Set token manually</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/set-token-manually.png" alt=""><figcaption><p>Set token manually</p></figcaption></figure>
 
 ## How to switch accounts
 

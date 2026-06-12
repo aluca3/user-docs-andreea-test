@@ -71,7 +71,7 @@ Snyk starts scanning the selected repositories for dependency files, such as `pa
 
 The imported Projects appear on your **Projects** page and are continuously checked for vulnerabilities.
 
-<figure><img src="../../.gitbook/assets/github_integration-fix_15dec2022 (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (16).jpeg" alt="Importing selected repositories to Snyk"><figcaption><p>Importing selected repositories to Snyk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/importing-selected-repositories.jpeg" alt="Importing selected repositories to Snyk"><figcaption><p>Importing selected repositories to Snyk</p></figcaption></figure>
 
 ### Uses of the GitHub Enterprise integration
 
@@ -96,7 +96,7 @@ To review and update the automatic fix pull request settings:
 1. In Snyk, navigate to **Settings** > **Integrations** > **GitHub Enterprise**.
 2. Scroll to the **Automatic fix pull requests** section, then select options as required:
 
-<figure><img src="../../.gitbook/assets/Screenshot 2023-04-28 at 15.41.56.png" alt="Automatic pull requests settings"><figcaption><p>Automatic pull request settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/automatic-pull-request-settings.png" alt="Automatic pull requests settings"><figcaption><p>Automatic pull request settings</p></figcaption></figure>
 
 #### Test new pull requests
 
@@ -111,7 +111,7 @@ To review and adjust the pull request test settings:
 1. Navigate to Organization **Settings** > **Integrations** > **GitHub Enterprise**.
 2. Scroll to **Snyk PR status checks**; see [Configure PR Checks](https://app.gitbook.com/s/BJO0IZx7zB6bOkotxQP2/prevent/pull-request-checks/configure-pull-request-checks) for details.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2023-04-28 at 15.43.34.png" alt="Default Snyk test for pull requests setting enabled"><figcaption><p>Default Snyk test for pull requests setting enabled</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/default-test-pull-requests-setting-enabled.png" alt="Default Snyk test for pull requests setting enabled"><figcaption><p>Default Snyk test for pull requests setting enabled</p></figcaption></figure>
 
 ### How to assign pull requests to users <a href="#pr-assignment" id="pr-assignment"></a>
 

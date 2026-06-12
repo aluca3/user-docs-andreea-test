@@ -33,7 +33,7 @@ The following CDNs are supported:
 
 You can navigate to the most severe vulnerability by triggering the provided code actions. This opens a vulnerability window to show more details:
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2023-03-17 at 14.04.13.png" alt="Code actions" width="217"><figcaption><p>Code actions</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/code-actions.png" alt="Code actions" width="217"><figcaption><p>Code actions</p></figcaption></figure>
 
 ## Snyk Open Source vulnerability window
 

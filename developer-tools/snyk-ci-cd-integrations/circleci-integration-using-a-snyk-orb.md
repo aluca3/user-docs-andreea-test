@@ -40,7 +40,7 @@ Optionally, if the build completes successfully and **MONITOR** is set to **True
 
 On the [Orbs registry](https://circleci.com/orbs/registry/), CircleCI displays a list of available Orbs customized for you directly, similar to the list in the image that follows.
 
-<figure><img src="../.gitbook/assets/download-Snyk-orb.png" alt="Snyk Orb for CircleCI"><figcaption><p>Snyk Orb for CircleCI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/orb-circleci.png" alt="Snyk Orb for CircleCI"><figcaption><p>Snyk Orb for CircleCI</p></figcaption></figure>
 
 In this list, find and click the relevant **Snyk** line to view the Snyk Orb information with examples, parameters, and values:
 

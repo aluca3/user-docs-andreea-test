@@ -23,7 +23,7 @@ After the license policy is updated, when Snyk detects a license violation, it i
 
 Example:
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2026-02-15 at 14.08.12.png" alt="License issue Card - Snyk web UI"><figcaption><p>License issue card in the Snyk Web UI</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/license-issue-card-web-ui.png" alt="License issue Card - Snyk web UI"><figcaption><p>License issue card in the Snyk Web UI</p></figcaption></figure>
 
 ## View and manage license policies
 
@@ -51,7 +51,7 @@ There are two types of dual or multiple licenses:
 
 * AND **-** If the license explicitly has `AND`, customers must comply with all (dual or multiple) licenses.
 
-<figure><img src="../../../.gitbook/assets/image (3) (1).png" alt="" width="185"><figcaption><p>Example of an AND license in npm</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/license-npm.png" alt="" width="185"><figcaption><p>Example of an AND license in npm</p></figcaption></figure>
 
 In both of these cases, Snyk displays the severity of the license with the highest severity when displaying issues, where all licenses have a severity.
 
